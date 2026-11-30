@@ -29,8 +29,18 @@
       "altYazi": "Köşe, kollu modüller ve opsiyonlarla alanınıza tam oturan kombinasyonu kurun."
     },
     "oneCikanlar": {
-      "mobilya": [],
-      "corner": []
+      "mobilya": [ "mobilya-dp-aspera-dugun-paketi",
+"mobilya-dp-vakko-dugun-paketi",
+"mobilya-dp-greno-dugun-paketi",
+"mobilya-dp-range-dugun-paketi",
+"mobilya-dp-larissa-dugun-paketi",
+"mobilya-dp-destan-dugun-paketi"],
+      "corner": ["corner-mina-kose-takimi",
+    "corner-gala-kose-takimi",
+    "corner-porto-kose-takimi",
+    "corner-dolce-kose-takimi",
+    "corner-bonj-kose-takimi",
+    "corner-elf-kose-takimi"]
     }
   },
   "defaultStore": {
