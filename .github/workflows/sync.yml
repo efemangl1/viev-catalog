@@ -1,10 +1,10 @@
 name: Katalog güncelle
 
 # Sitelerdeki ürünleri tarar ve data/catalog.json dosyasını günceller.
-# Uygulama bu dosyayı internetten okur; siteye ürün yüklenince en geç bir saat içinde uygulamada görünür.
+# Uygulama bu dosyayı internetten okur; siteye ürün yüklenince genelde bir-iki saat içinde uygulamada görünür (GitHub zamanlayıcısı bazen gecikir).
 on:
   schedule:
-    - cron: '0 * * * *' # her saat başı (UTC)
+    - cron: '17,47 * * * *' # saatte 2 kez, :17 ve :47 (UTC). Saat başı (:00) GitHub'da en yoğun an, çalışmalar çok gecikiyor; ara dakikalar daha güvenilir
   workflow_dispatch: {} # Actions sekmesinden elle de çalıştırılabilir
   push:
     paths:
